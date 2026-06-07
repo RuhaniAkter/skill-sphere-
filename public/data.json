@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "title": "Complete Web Development Bootcamp",
+    "instructor": "John Doe",
+    "duration": "20 hours",
+    "rating": 4.8,
+    "level": "Beginner",
+    "description": "Learn full-stack web development from scratch using modern tools.",
+    "image": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=500&q=80",
+    "category": "Development",
+    "price": "$49"
+  },
+  {
+    "id": 2,
+    "title": "Next.js 15 Masterclass",
+    "instructor": "Jane Smith",
+    "duration": "15 hours",
+    "rating": 4.9,
+    "level": "Advanced",
+    "description": "Master production-ready Next.js from scratch with clean architecture.",
+    "image": "https://images.unsplash.com/photo-1618401471353-b98aedd07871?auto=format&fit=crop&w=500&q=80",
+    "category": "Development",
+    "price": "$59"
+  },
+  {
+    "id": 3,
+    "title": "Tailwind CSS UI Design",
+    "instructor": "Alex Johnson",
+    "duration": "10 hours",
+    "rating": 4.7,
+    "level": "Intermediate",
+    "description": "Master utility-first CSS to build beautiful, responsive interfaces.",
+    "image": "https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?auto=format&fit=crop&w=500&q=80",
+    "category": "Design",
+    "price": "$29"
+  },
+  {
+    "id": 4,
+    "title": "React 19 Modern Fundamentals",
+    "instructor": "Sarah Lee",
+    "duration": "18 hours",
+    "rating": 4.9,
+    "level": "Beginner",
+    "description": "Deep dive into React 19 core concept and advanced state hooks.",
+    "image": "https://images.unsplash.com/photo-1633356122544-f134324a6cee?auto=format&fit=crop&w=500&q=80",
+    "category": "Development",
+    "price": "$39"
+  },
+  {
+    "id": 5,
+    "title": "UI/UX Design Essentials",
+    "instructor": "Michael Chang",
+    "duration": "12 hours",
+    "rating": 4.6,
+    "level": "Beginner",
+    "description": "Learn typography, wireframing, and interactive prototyping techniques.",
+    "image": "https://images.unsplash.com/photo-1586717791821-3f44a563fa4c?auto=format&fit=crop&w=500&q=80",
+    "category": "Design",
+    "price": "$35"
+  },
+  {
+    "id": 6,
+    "title": "JavaScript Clean Code Architecture",
+    "instructor": "David Miller",
+    "duration": "14 hours",
+    "rating": 4.8,
+    "level": "Intermediate",
+    "description": "Write boilerplate-free, scalable, and professional JavaScript code.",
+    "image": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=500&q=80",
+    "category": "Development",
+    "price": "$45"
+  }
+]
